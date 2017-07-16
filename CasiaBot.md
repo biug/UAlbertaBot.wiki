@@ -4,8 +4,7 @@ For our developing time is limited (less than two weeks), Casia now uses Zerg on
 Casia can choose different strategies according to different situations. The strategies Casia uses is written by manual work, which are mainly about the use of zerglings, lurkers and mutalisks, and some reactions responding to certain circumstances or scouting results. For different kinds of troops (troops that are consisted of different Zerg species), Casia can command them by using "micro-manager" which focus on every individual.
 Because priori knowledge can not be really reliable, so in next version, Casia will use neural network to help choose the best strategy according to certain circumstance.
 
-Below is an overview of some main features of Casia.
-
+Below is an overview of some main features of Casia.  
 **Change strategy according to the current situation:**  
 The declaration of relevant functions are defined in ActionZergBase.h, flag canDeployAction is used to determine whether a certain strategy will be used. Tick indicates the end of the strategy which is being used. For every strategy, we defined some conditions, if they are satisfied, the flag canDeployAction would be enabled, then the corresponding strategy will be run.  
 **Casia vs Protoss**  
